@@ -199,15 +199,7 @@
 				<suiteXmlFile>Test Suites/SimpleTest.xml</suiteXmlFile>
 			</properties>
 		</profile>
-				<profile>
-			<id>CucumberTests</id>
-			<properties>
-				<includes>
-				<include>**/TestNGTestRunner.java</include>
-				</includes>
 				
-			</properties>
-		</profile>
 
 	</profiles>
 </project>
