@@ -1,0 +1,8 @@
+seleniumFrameworkOne\abstractComponents\AbstractComponent.class
+seleniumFrameworkOne\pageobjects\OrderHistoryPage.class
+seleniumFrameworkOne\pageobjects\ProductsPage.class
+seleniumFrameworkOne\pageobjects\Cartpage.class
+seleniumFrameworkOne\resources\ExtReport.class
+seleniumFrameworkOne\pageobjects\OrderConfirmationPage.class
+seleniumFrameworkOne\pageobjects\LandingPage.class
+seleniumFrameworkOne\pageobjects\OrderPage.class

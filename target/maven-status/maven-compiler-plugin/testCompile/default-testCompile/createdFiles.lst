@@ -1,0 +1,9 @@
+seleniumFrameworkOne\testComponents\BaseTest.class
+seleniumFrameworkOne\testComponents\Listeners.class
+seleniumFrameworkOne\testComponents\RetryFailedTests.class
+seleniumFrameworkOne\tests\ErrorValidationTest.class
+seleniumFrameworkOne\tests\SubmitOrderTest.class
+seleniumFrameworkOne\testComponents\BaseTest$1.class
+seleniumFrameworkOne\data\DataReader$1.class
+seleniumFrameworkOne\data\DataReader.class
+seleniumFrameworkOne\tests\StandAloneTest.class
