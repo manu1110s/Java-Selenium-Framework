@@ -1,47 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-11T14:36:29 IST" name="Default suite" finished-at="2026-12-11T14:36:33 IST" duration-ms="4178">
+  <suite started-at="2026-12-12T10:02:08 IST" name="Suite" finished-at="2026-12-12T10:02:17 IST" duration-ms="9079">
     <groups>
-      <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@67c27493]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
-      </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-11T14:36:29 IST" name="Default test" finished-at="2026-12-11T14:36:33 IST" duration-ms="4178">
-      <class name="cucumber.TestNGTestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:cucumber.TestNGTestRunner@67c27493]" started-at="2026-12-11T14:36:29 IST" name="setUpClass" finished-at="2026-12-11T14:36:30 IST" duration-ms="381" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA[org.testng.TestRunner@1704f67f]]>
-              </value>
-            </param>
-          </params>
+    <test started-at="2026-12-12T10:02:08 IST" name="Error Vaidation Tests" finished-at="2026-12-12T10:02:17 IST" duration-ms="9079">
+      <class name="seleniumFrameworkOne.tests.ErrorValidationTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:08 IST" name="launchApplication" finished-at="2026-12-12T10:02:10 IST" duration-ms="2836" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:cucumber.TestNGTestRunner@67c27493]" started-at="2026-12-11T14:36:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-11T14:36:33 IST" duration-ms="3748" status="PASS">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Negative Test for logging in."]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["Error validations of the ecommerce website"]]>
-              </value>
-            </param>
-          </params>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="loginErrorValidation()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:10 IST" name="loginErrorValidation" finished-at="2026-12-12T10:02:11 IST" duration-ms="383" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:cucumber.TestNGTestRunner@67c27493]" started-at="2026-12-11T14:36:33 IST" name="tearDownClass" finished-at="2026-12-11T14:36:33 IST" duration-ms="18" status="PASS">
+        </test-method> <!-- loginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:11 IST" name="tearDown" finished-at="2026-12-12T10:02:11 IST" duration-ms="158" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- tearDownClass -->
-      </class> <!-- cucumber.TestNGTestRunner -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:11 IST" name="launchApplication" finished-at="2026-12-12T10:02:14 IST" duration-ms="3076" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productsNotFoundValidation()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:14 IST" name="productsNotFoundValidation" finished-at="2026-12-12T10:02:14 IST" duration-ms="502" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productsNotFoundValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:14 IST" name="tearDown" finished-at="2026-12-12T10:02:15 IST" duration-ms="167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:15 IST" name="launchApplication" finished-at="2026-12-12T10:02:16 IST" duration-ms="1419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="simpleTest()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:16 IST" name="simpleTest" finished-at="2026-12-12T10:02:16 IST" duration-ms="356" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- simpleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:seleniumFrameworkOne.tests.ErrorValidationTest@242f872e]" started-at="2026-12-12T10:02:16 IST" name="tearDown" finished-at="2026-12-12T10:02:17 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- seleniumFrameworkOne.tests.ErrorValidationTest -->
+    </test> <!-- Error Vaidation Tests -->
+  </suite> <!-- Suite -->
 </testng-results>
